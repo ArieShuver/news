@@ -1,1 +1,0 @@
-export const NEWS_API_KEY="f6c3aa46e1e94513a832d445e5c5c69f"
