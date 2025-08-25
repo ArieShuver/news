@@ -1,0 +1,112 @@
+    .header {
+        display: flex;
+        gap: 20%;
+        justify-content: center;
+        font-size: x-large;
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+        background-color: black;
+    }
+
+    .main {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 20px;
+        justify-content: center;
+    }
+
+    .article {
+        border: 1px solid #ccc;
+        padding: 10px;
+        width: 27%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .article img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+    }
+
+    .hover:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+        cursor: pointer;
+        transform: scale(1.1);
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .post {
+        width: 70%;
+        height: auto;
+        margin-top: calc(20px + 2%);
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    .onPost {
+        width: 70%;
+        height: auto;
+        margin-top: calc(20px + 2%);
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        justify-self: center;
+
+    }
+
+    .onPost img {
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+        border-radius: 5px 5px 0 0;
+    }
+.new-post {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    margin: 20px auto;
+    width: 70%;
+    max-width: 600px;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    align-items: center;
+}
+
+.new-post input,
+.new-post textarea {
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.new-post input:focus,
+.new-post textarea:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.3);
+    outline: none;
+}
+
+.new-post button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.new-post button:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+
